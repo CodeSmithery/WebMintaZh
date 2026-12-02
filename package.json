@@ -1,0 +1,22 @@
+{
+  "name": "webmintazh",
+  "version": "1.0.0",
+  "description": "",
+  "main": "feladat1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "node feladat1.js",
+    "serve2": "node feladat2.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1",
+    "mysql2": "^3.26.0",
+    "serve": "^14.2.8"
+  }
+}
